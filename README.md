@@ -9,7 +9,7 @@ Entry for the make.fun bounty `u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f6
 
 `main.ts` writes one pitch line to `/output/entry.txt`:
 
-> You already own an iceberg. This cube is the only ice in Antarctica with a waiting list — hand-cut, slow-melting, and it makes your drink taste like it booked a table.
+> You already own an iceberg. This cube is the only ice in Antarctica with a waiting list — hand-cut, slow-melting, and it makes your drink taste like it has a reservation.
 
 One line, inside the 1–199 character gate, no trailing newline. The angle is
 scarcity and prestige, not weather: ice so exclusive it has a waiting list

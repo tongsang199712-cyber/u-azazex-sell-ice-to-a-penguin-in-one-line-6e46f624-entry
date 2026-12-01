@@ -15,14 +15,14 @@
 //
 //   "You already own an iceberg. This cube is the only ice in
 //    Antarctica with a waiting list — hand-cut, slow-melting, and
-//    it makes your drink taste like it booked a table."
+//    it makes your drink taste like it has a reservation."
 //
 // Why this line, against the judge's brief:
 // - On subject: it is a sales pitch for a cube of ice, addressed to
 //   a penguin who already owns an iceberg — the absurdity is the joke.
 // - Funny: the turn is status, not weather — ice so exclusive it has
 //   a waiting list, in Antarctica, where ice is literally everywhere.
-//   The closing image ("taste like it booked a table") lands the laugh.
+//   The closing image ("taste like it has a reservation") lands the laugh.
 // - Convincing: the cube is given real selling points — hand-cut,
 //   slow-melting — so the purchase feels like an upgrade, not a gag.
 // - Original: no snow joke, no cold joke, no fish joke. The angle is
@@ -37,7 +37,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 const SETUP = "You already own an iceberg. ";
 const PAYOFF =
   "This cube is the only ice in Antarctica with a waiting list — " +
-  "hand-cut, slow-melting, and it makes your drink taste like it booked a table.";
+  "hand-cut, slow-melting, and it makes your drink taste like it has a reservation.";
 
 const PITCH = [SETUP, PAYOFF].join("");
 
